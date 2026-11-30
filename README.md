@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/harshr3107/DSA-/tree/master/1239-maximum-length-of-a-concatenated-string-with-unique-characters) |
 | [1254-number-of-closed-islands](https://github.com/harshr3107/DSA-/tree/master/1254-number-of-closed-islands) |
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/harshr3107/DSA-/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
+| [1357-apply-discount-every-n-orders](https://github.com/harshr3107/DSA-/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/harshr3107/DSA-/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1386-cinema-seat-allocation](https://github.com/harshr3107/DSA-/tree/master/1386-cinema-seat-allocation) |
 | [1395-count-number-of-teams](https://github.com/harshr3107/DSA-/tree/master/1395-count-number-of-teams) |
@@ -227,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/harshr3107/DSA-/tree/master/0567-permutation-in-string) |
 | [0721-accounts-merge](https://github.com/harshr3107/DSA-/tree/master/0721-accounts-merge) |
 | [0930-binary-subarrays-with-sum](https://github.com/harshr3107/DSA-/tree/master/0930-binary-subarrays-with-sum) |
+| [1357-apply-discount-every-n-orders](https://github.com/harshr3107/DSA-/tree/master/1357-apply-discount-every-n-orders) |
 | [1386-cinema-seat-allocation](https://github.com/harshr3107/DSA-/tree/master/1386-cinema-seat-allocation) |
 | [1519-number-of-nodes-in-the-sub-tree-with-the-same-label](https://github.com/harshr3107/DSA-/tree/master/1519-number-of-nodes-in-the-sub-tree-with-the-same-label) |
 | [1797-design-authentication-manager](https://github.com/harshr3107/DSA-/tree/master/1797-design-authentication-manager) |
@@ -802,6 +804,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/harshr3107/DSA-/tree/master/1357-apply-discount-every-n-orders) |
 | [1797-design-authentication-manager](https://github.com/harshr3107/DSA-/tree/master/1797-design-authentication-manager) |
 ## Doubly-Linked List
 |  |
