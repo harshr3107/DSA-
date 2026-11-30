@@ -1,46 +1,64 @@
-class Solution {
-public:
-    static constexpr int INF = 1000000000;
 
-    int getmin(vector<pair<int, int>>& v, int i, int lcover, int n,
-               vector<unordered_map<int, int>>& dp) {
-        if (lcover == n) {
-            return 0;
+class compare
+{
+    public:
+
+    bool operator()(pair<int,int>& a,pair<int,int>& b)
+    {
+        if(a.first==b.first)
+        {
+            return a.second<b.second;
+
         }
 
-        if (i == v.size() || v[i].first > lcover) {
-            return INF;
-        }
-
-        auto it = dp[i].find(lcover);
-        if (it != dp[i].end()) {
-            return it->second;
-        }
-
-        int take = INF;
-        if (v[i].second > lcover) {
-            take = 1 + getmin(v, i + 1, v[i].second, n, dp);
-        }
-
-        int nottake = getmin(v, i + 1, lcover, n, dp);
-
-        return dp[i][lcover] = min(take, nottake);
+        return a.first>b.first;
     }
 
-    int minTaps(int n, vector<int>& ranges) {
-        vector<pair<int, int>> v;
+};
 
-        for (int i = 0; i < ranges.size(); i++) {
-            int left = max(i - ranges[i], 0);
-            int right = min(n, i + ranges[i]);
-            v.push_back(make_pair(left, right));
+
+
+
+
+
+class Solution {
+public:
+    int minTaps(int n, vector<int>& ranges) {
+
+
+        priority_queue<pair<int,int>,vector<pair<int,int>>,compare> pq;
+
+        vector<int> jump(ranges.size(),0);
+        
+        for(int i=0;i<ranges.size();i++)
+        {
+            int start = max(0,i-ranges[i]);
+            int end = min(n,ranges[i]+i);
+
+            jump[start]=max(jump[start],end);
         }
 
-        sort(v.begin(), v.end());
 
-        vector<unordered_map<int, int>> dp(v.size());
-        int h = getmin(v, 0, 0, n, dp);
+        int currentend=0;
+        int ans=0;
+        int cmaxi=0;
 
-        return h >= INF ? -1 : h;
+        for(int i=0;i<jump.size()-1;i++)
+        {
+            cmaxi=max(cmaxi,jump[i]);
+
+            if(currentend==i)
+            {
+                ans++;
+               currentend=cmaxi;
+            }
+
+        }
+
+       return currentend==n?ans:-1;
+
+
+
+        
     }
 };
