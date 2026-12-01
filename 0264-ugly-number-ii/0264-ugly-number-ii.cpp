@@ -8,11 +8,7 @@ class compare
         return a>b;
     }
 
-
 };
-
-
-
 
 
 
@@ -23,32 +19,29 @@ class Solution {
 public:
 
 
-
-
     int nthUglyNumber(int n) {
+         
+         priority_queue<long long,vector<long long>,compare> pq;
+
+         pq.push(1LL);
+         pq.push(2LL);
+         pq.push(3LL);
+         pq.push(5LL);
+
+         unordered_set<long long> st;
+         st.insert(1LL);
+         st.insert(2LL);
+         st.insert(3LL);
+         st.insert(5LL);
+
+         long long h=1LL;
 
 
-        priority_queue<long long,vector<long long>,compare> pq;
+         while(h<=n)
+         {
 
-        pq.push(1);
-        pq.push(2);
-        pq.push(3);
-        pq.push(5);
-
-        unordered_set<long long> st;
-        st.insert(1);
-        st.insert(2);
-        st.insert(3);
-        st.insert(5);
-
-        int h=1;
-
-        while(h<=n)
-        {
             long long a = pq.top();
             pq.pop();
-
-            //cout<<"the "<<h<<" th number is "<<a<<endl;
 
             if(h==n)
             {
@@ -59,28 +52,33 @@ public:
             {
                 pq.push(a*2);
                 st.insert(a*2);
+
             }
 
             if(st.find(a*3)==st.end())
             {
                 pq.push(a*3);
                 st.insert(a*3);
-            }
 
+            }
 
             if(st.find(a*5)==st.end())
             {
                 pq.push(a*5);
                 st.insert(a*5);
+
             }
 
             h++;
 
 
-        }
 
 
-        return -1;
-        
+         }
+
+
+         return 1;
+
+
     }
 };
