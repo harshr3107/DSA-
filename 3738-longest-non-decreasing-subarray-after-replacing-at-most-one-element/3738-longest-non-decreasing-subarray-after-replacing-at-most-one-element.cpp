@@ -3,40 +3,44 @@ public:
     int longestSubarray(vector<int>& nums) {
 
         int i=0;
-        int j=1;
-        int replaced=-1;
-        int ans=1;
+        int j =0;
+        int clen=0;
+        int prevlen=0;
+        int ans=0;
+        int n = nums.size();
 
-        while(j<nums.size())
+        while(i<n)
         {
-            if(nums[j]<nums[j-1])
-            {
-                if(replaced!=-1)
-                {
-                    i=max(i,replaced+1);
-                }
+            j=i;
 
-                replaced=j-1;
+            while((j+1)<n && nums[j]<=nums[j+1])
+            {
+                j++;
             }
 
-            // Check both replacement possibilities
-            if(replaced>=i)
+            clen = j-i+1;
+
+            ans=max(ans,min(clen+1,n));
+
+            if((i-2)>=0)
             {
-                if(replaced-1>=i &&
-                   nums[replaced-1]>nums[replaced+1])
+            bool chengeprev = nums[i-2]<=nums[i];
+            bool changecurr = ((i+1<n) && (nums[i-1]<=nums[i+1])); 
+
+                if(chengeprev || changecurr)
                 {
-                    if(replaced+2<=j &&
-                       nums[replaced]>nums[replaced+2])
-                    {
-                        i=replaced;
-                    }
+                    ans=max(ans,prevlen+clen);
                 }
             }
 
-            ans=max(ans,j-i+1);
-            j++;
+            prevlen=clen;
+            i=j+1;
+
+
+
         }
 
         return ans;
+        
     }
 };
