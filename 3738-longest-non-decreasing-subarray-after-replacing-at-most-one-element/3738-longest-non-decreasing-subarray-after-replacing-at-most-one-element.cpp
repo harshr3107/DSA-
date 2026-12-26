@@ -19,17 +19,17 @@ public:
                 replaced=j-1;
             }
 
+            // Check both replacement possibilities
             if(replaced>=i)
             {
-                bool left = (replaced==i ||
-                             nums[replaced-1]<=nums[replaced+1]);
-
-                bool right = (replaced+1==j ||
-                              nums[replaced]<=nums[replaced+2]);
-
-                if(!left && !right)
+                if(replaced-1>=i &&
+                   nums[replaced-1]>nums[replaced+1])
                 {
-                    i=replaced;
+                    if(replaced+2<=j &&
+                       nums[replaced]>nums[replaced+2])
+                    {
+                        i=replaced;
+                    }
                 }
             }
 
