@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/harshr3107/DSA-/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3387-maximize-amount-after-two-days-of-conversions](https://github.com/harshr3107/DSA-/tree/master/3387-maximize-amount-after-two-days-of-conversions) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/harshr3107/DSA-/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3894-traffic-signal-color](https://github.com/harshr3107/DSA-/tree/master/3894-traffic-signal-color) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/harshr3107/DSA-/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Array
 |  |
@@ -581,6 +582,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/harshr3107/DSA-/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/harshr3107/DSA-/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/harshr3107/DSA-/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [3894-traffic-signal-color](https://github.com/harshr3107/DSA-/tree/master/3894-traffic-signal-color) |
 | [3988-create-grid-with-exactly-k-paths-i](https://github.com/harshr3107/DSA-/tree/master/3988-create-grid-with-exactly-k-paths-i) |
 | [4061-minimum-queen-moves-to-reach-target](https://github.com/harshr3107/DSA-/tree/master/4061-minimum-queen-moves-to-reach-target) |
 ## Two Pointers
@@ -606,6 +608,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2482-difference-between-ones-and-zeros-in-row-and-column](https://github.com/harshr3107/DSA-/tree/master/2482-difference-between-ones-and-zeros-in-row-and-column) |
 | [3360-stone-removal-game](https://github.com/harshr3107/DSA-/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/harshr3107/DSA-/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/harshr3107/DSA-/tree/master/3894-traffic-signal-color) |
 ## Tree
 |  |
 | ------- |
