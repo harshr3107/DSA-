@@ -3,13 +3,15 @@ public:
     int longestSubarray(vector<int>& nums) {
 
         int i=0;
-        int j =0;
+        int j=0;
         int clen=0;
         int prevlen=0;
         int ans=0;
+
         int n = nums.size();
 
-        while(i<n)
+
+        while(i<nums.size())
         {
             j=i;
 
@@ -18,19 +20,15 @@ public:
                 j++;
             }
 
-            clen = j-i+1;
+            clen=j-i+1;
+            ans=max(ans,min(n,clen+1));
 
-            ans=max(ans,min(clen+1,n));
+            bool left = ((i-2>=0) && (nums[i-2]<=nums[i]));
+            bool right = ((i-1)>=0 && (i+1)<n && nums[i-1]<=nums[i+1]);
 
-            if((i-2)>=0)
+            if(left || right)
             {
-            bool chengeprev = nums[i-2]<=nums[i];
-            bool changecurr = ((i+1<n) && (nums[i-1]<=nums[i+1])); 
-
-                if(chengeprev || changecurr)
-                {
-                    ans=max(ans,prevlen+clen);
-                }
+                ans=max(ans,clen+prevlen);
             }
 
             prevlen=clen;
