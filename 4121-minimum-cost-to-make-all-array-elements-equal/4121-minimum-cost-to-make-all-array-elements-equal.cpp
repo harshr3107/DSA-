@@ -33,7 +33,7 @@ public:
         long long ans=LLONG_MAX;
         long long n=nums.size();
 
-        while(low<n)
+        while(low<n-1)
         {
             int nextelem=nextelement[low]-1;
             int prevelem=prevelement[low];
@@ -44,7 +44,7 @@ public:
             }
 
             // Skip invalid boundary singleton blocks
-            if((low==0 && nextelem==0) || low==n-1)
+            if((low==0 && nextelem==0))
             {
                 low=nextelement[low];
                 continue;
