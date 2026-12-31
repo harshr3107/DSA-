@@ -243,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0127-word-ladder](https://github.com/harshr3107/DSA-/tree/master/0127-word-ladder) |
 | [0139-word-break](https://github.com/harshr3107/DSA-/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/harshr3107/DSA-/tree/master/0140-word-break-ii) |
+| [0146-lru-cache](https://github.com/harshr3107/DSA-/tree/master/0146-lru-cache) |
 | [0264-ugly-number-ii](https://github.com/harshr3107/DSA-/tree/master/0264-ugly-number-ii) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/harshr3107/DSA-/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0525-contiguous-array](https://github.com/harshr3107/DSA-/tree/master/0525-contiguous-array) |
@@ -855,15 +856,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/harshr3107/DSA-/tree/master/0146-lru-cache) |
 | [1797-design-authentication-manager](https://github.com/harshr3107/DSA-/tree/master/1797-design-authentication-manager) |
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/harshr3107/DSA-/tree/master/0146-lru-cache) |
 | [1357-apply-discount-every-n-orders](https://github.com/harshr3107/DSA-/tree/master/1357-apply-discount-every-n-orders) |
 | [1797-design-authentication-manager](https://github.com/harshr3107/DSA-/tree/master/1797-design-authentication-manager) |
 ## Doubly-Linked List
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/harshr3107/DSA-/tree/master/0146-lru-cache) |
 | [1797-design-authentication-manager](https://github.com/harshr3107/DSA-/tree/master/1797-design-authentication-manager) |
 ## Ordered Set
 |  |
