@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/harshr3107/DSA-/tree/master/0011-container-with-most-water) |
 | [0036-valid-sudoku](https://github.com/harshr3107/DSA-/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/harshr3107/DSA-/tree/master/0037-sudoku-solver) |
+| [0042-trapping-rain-water](https://github.com/harshr3107/DSA-/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/harshr3107/DSA-/tree/master/0045-jump-game-ii) |
 | [0139-word-break](https://github.com/harshr3107/DSA-/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/harshr3107/DSA-/tree/master/0140-word-break-ii) |
@@ -274,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/harshr3107/DSA-/tree/master/0042-trapping-rain-water) |
 | [0071-simplify-path](https://github.com/harshr3107/DSA-/tree/master/0071-simplify-path) |
 | [0456-132-pattern](https://github.com/harshr3107/DSA-/tree/master/0456-132-pattern) |
 | [1021-remove-outermost-parentheses](https://github.com/harshr3107/DSA-/tree/master/1021-remove-outermost-parentheses) |
@@ -292,6 +294,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0010-regular-expression-matching](https://github.com/harshr3107/DSA-/tree/master/0010-regular-expression-matching) |
+| [0042-trapping-rain-water](https://github.com/harshr3107/DSA-/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/harshr3107/DSA-/tree/master/0045-jump-game-ii) |
 | [0087-scramble-string](https://github.com/harshr3107/DSA-/tree/master/0087-scramble-string) |
 | [0091-decode-ways](https://github.com/harshr3107/DSA-/tree/master/0091-decode-ways) |
@@ -618,6 +621,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/harshr3107/DSA-/tree/master/0011-container-with-most-water) |
+| [0042-trapping-rain-water](https://github.com/harshr3107/DSA-/tree/master/0042-trapping-rain-water) |
 | [0567-permutation-in-string](https://github.com/harshr3107/DSA-/tree/master/0567-permutation-in-string) |
 | [0633-sum-of-square-numbers](https://github.com/harshr3107/DSA-/tree/master/0633-sum-of-square-numbers) |
 | [0719-find-k-th-smallest-pair-distance](https://github.com/harshr3107/DSA-/tree/master/0719-find-k-th-smallest-pair-distance) |
@@ -885,6 +889,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/harshr3107/DSA-/tree/master/0042-trapping-rain-water) |
 | [0456-132-pattern](https://github.com/harshr3107/DSA-/tree/master/0456-132-pattern) |
 | [2104-sum-of-subarray-ranges](https://github.com/harshr3107/DSA-/tree/master/2104-sum-of-subarray-ranges) |
 | [2617-minimum-number-of-visited-cells-in-a-grid](https://github.com/harshr3107/DSA-/tree/master/2617-minimum-number-of-visited-cells-in-a-grid) |
