@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0719-find-k-th-smallest-pair-distance](https://github.com/harshr3107/DSA-/tree/master/0719-find-k-th-smallest-pair-distance) |
 | [0721-accounts-merge](https://github.com/harshr3107/DSA-/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/harshr3107/DSA-/tree/master/0733-flood-fill) |
+| [0739-daily-temperatures](https://github.com/harshr3107/DSA-/tree/master/0739-daily-temperatures) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/harshr3107/DSA-/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0827-making-a-large-island](https://github.com/harshr3107/DSA-/tree/master/0827-making-a-large-island) |
 | [0871-minimum-number-of-refueling-stops](https://github.com/harshr3107/DSA-/tree/master/0871-minimum-number-of-refueling-stops) |
@@ -283,6 +284,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/harshr3107/DSA-/tree/master/0042-trapping-rain-water) |
 | [0071-simplify-path](https://github.com/harshr3107/DSA-/tree/master/0071-simplify-path) |
 | [0456-132-pattern](https://github.com/harshr3107/DSA-/tree/master/0456-132-pattern) |
+| [0739-daily-temperatures](https://github.com/harshr3107/DSA-/tree/master/0739-daily-temperatures) |
 | [1021-remove-outermost-parentheses](https://github.com/harshr3107/DSA-/tree/master/1021-remove-outermost-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/harshr3107/DSA-/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2019-the-score-of-students-solving-math-expression](https://github.com/harshr3107/DSA-/tree/master/2019-the-score-of-students-solving-math-expression) |
@@ -907,6 +909,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/harshr3107/DSA-/tree/master/0042-trapping-rain-water) |
 | [0456-132-pattern](https://github.com/harshr3107/DSA-/tree/master/0456-132-pattern) |
+| [0739-daily-temperatures](https://github.com/harshr3107/DSA-/tree/master/0739-daily-temperatures) |
 | [2104-sum-of-subarray-ranges](https://github.com/harshr3107/DSA-/tree/master/2104-sum-of-subarray-ranges) |
 | [2617-minimum-number-of-visited-cells-in-a-grid](https://github.com/harshr3107/DSA-/tree/master/2617-minimum-number-of-visited-cells-in-a-grid) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/harshr3107/DSA-/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
