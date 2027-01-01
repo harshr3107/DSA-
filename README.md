@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/harshr3107/DSA-/tree/master/0037-sudoku-solver) |
 | [0042-trapping-rain-water](https://github.com/harshr3107/DSA-/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/harshr3107/DSA-/tree/master/0045-jump-game-ii) |
+| [0051-n-queens](https://github.com/harshr3107/DSA-/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/harshr3107/DSA-/tree/master/0053-maximum-subarray) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/harshr3107/DSA-/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0139-word-break](https://github.com/harshr3107/DSA-/tree/master/0139-word-break) |
@@ -181,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/harshr3107/DSA-/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0037-sudoku-solver](https://github.com/harshr3107/DSA-/tree/master/0037-sudoku-solver) |
+| [0051-n-queens](https://github.com/harshr3107/DSA-/tree/master/0051-n-queens) |
 | [0095-unique-binary-search-trees-ii](https://github.com/harshr3107/DSA-/tree/master/0095-unique-binary-search-trees-ii) |
 | [0113-path-sum-ii](https://github.com/harshr3107/DSA-/tree/master/0113-path-sum-ii) |
 | [0140-word-break-ii](https://github.com/harshr3107/DSA-/tree/master/0140-word-break-ii) |
@@ -929,6 +931,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/harshr3107/DSA-/tree/master/0037-sudoku-solver) |
+| [0051-n-queens](https://github.com/harshr3107/DSA-/tree/master/0051-n-queens) |
 ## Dancing Links
 |  |
 | ------- |
