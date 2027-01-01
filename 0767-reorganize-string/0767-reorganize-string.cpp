@@ -43,7 +43,7 @@ public:
 
         while(!pq.empty())
         {
-            cout<<"current value of ans is "<<ans<<endl;
+            //cout<<"current value of ans is "<<ans<<endl;
             auto it = pq.top();
             pq.pop();
             ans+=it.first;
