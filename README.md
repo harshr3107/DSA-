@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/harshr3107/DSA-/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/harshr3107/DSA-/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/harshr3107/DSA-/tree/master/0011-container-with-most-water) |
+| [0031-next-permutation](https://github.com/harshr3107/DSA-/tree/master/0031-next-permutation) |
 | [0036-valid-sudoku](https://github.com/harshr3107/DSA-/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/harshr3107/DSA-/tree/master/0037-sudoku-solver) |
 | [0042-trapping-rain-water](https://github.com/harshr3107/DSA-/tree/master/0042-trapping-rain-water) |
@@ -621,6 +622,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/harshr3107/DSA-/tree/master/0011-container-with-most-water) |
+| [0031-next-permutation](https://github.com/harshr3107/DSA-/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/harshr3107/DSA-/tree/master/0042-trapping-rain-water) |
 | [0567-permutation-in-string](https://github.com/harshr3107/DSA-/tree/master/0567-permutation-in-string) |
 | [0633-sum-of-square-numbers](https://github.com/harshr3107/DSA-/tree/master/0633-sum-of-square-numbers) |
