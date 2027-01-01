@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/harshr3107/DSA-/tree/master/0037-sudoku-solver) |
 | [0042-trapping-rain-water](https://github.com/harshr3107/DSA-/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/harshr3107/DSA-/tree/master/0045-jump-game-ii) |
+| [0053-maximum-subarray](https://github.com/harshr3107/DSA-/tree/master/0053-maximum-subarray) |
 | [0139-word-break](https://github.com/harshr3107/DSA-/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/harshr3107/DSA-/tree/master/0140-word-break-ii) |
 | [0200-number-of-islands](https://github.com/harshr3107/DSA-/tree/master/0200-number-of-islands) |
@@ -298,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0010-regular-expression-matching](https://github.com/harshr3107/DSA-/tree/master/0010-regular-expression-matching) |
 | [0042-trapping-rain-water](https://github.com/harshr3107/DSA-/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/harshr3107/DSA-/tree/master/0045-jump-game-ii) |
+| [0053-maximum-subarray](https://github.com/harshr3107/DSA-/tree/master/0053-maximum-subarray) |
 | [0087-scramble-string](https://github.com/harshr3107/DSA-/tree/master/0087-scramble-string) |
 | [0091-decode-ways](https://github.com/harshr3107/DSA-/tree/master/0091-decode-ways) |
 | [0095-unique-binary-search-trees-ii](https://github.com/harshr3107/DSA-/tree/master/0095-unique-binary-search-trees-ii) |
@@ -819,6 +821,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/harshr3107/DSA-/tree/master/0004-median-of-two-sorted-arrays) |
+| [0053-maximum-subarray](https://github.com/harshr3107/DSA-/tree/master/0053-maximum-subarray) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/harshr3107/DSA-/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Binary Indexed Tree
 |  |
