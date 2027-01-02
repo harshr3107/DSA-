@@ -1,37 +1,50 @@
 class Solution {
 public:
 
-    int start = 0;
-    int maxLen = 1;
-
-    void expand(string &s, int left, int right)
+    
+    void checkpalin(string& s,int left,int right,int& start,int& maxlen)
     {
-        while (left >= 0 &&
-               right < s.size() &&
-               s[left] == s[right])
-        {
-            if (right - left + 1 > maxLen)
-            {
-                maxLen = right - left + 1;
-                start = left;
-            }
+        
 
-            left--;
-            right++;
+        while(left>=0 && right<s.length() && s.at(left)==s.at(right))
+        {
+                int clen = right-left+1;
+
+                if(clen>maxlen)
+                {
+                    start=left;
+                    maxlen=clen;
+
+                }
+
+                left--;
+                right++;
         }
+
     }
+
+   
 
     string longestPalindrome(string s) {
 
-        if (s.size() <= 1)
-            return s;
-
-        for (int i = 0; i < s.size(); i++)
+        if(s.length()<=1)
         {
-            expand(s, i, i);       // odd
-            expand(s, i, i + 1);   // even
+            return s;
         }
 
-        return s.substr(start, maxLen);
+        int start=0;
+        int maxlen=1;
+
+        for(int i=0;i<s.length();i++)
+        {
+            checkpalin(s,i,i,start,maxlen);
+            checkpalin(s,i,i+1,start,maxlen);
+
+        }
+
+        return s.substr(start,maxlen);
+
+
+        
     }
 };
